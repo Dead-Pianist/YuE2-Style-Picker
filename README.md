@@ -11,19 +11,23 @@ A custom node for ComfyUI that makes choosing music styles, instruments and genr
 - Editable style prompt with live preview.
 - No additional Python dependencies or model downloads.
 
+## Requirements
+install this node for converting vocals into instruments. check the workflow in this repo.
+https://github.com/rmatif/ComfyUI-YuE2-Instrumental
+
 ## Installation
 
 Open a terminal in your `ComfyUI/custom_nodes` folder and run:
 
 ```bash
-git clone https://github.com/Dead-Pianist/ComfyUI-YuE2-Style-Picker.git
+git clone https://github.com/Dead-Pianist/YuE2-Style-Picker.git
 ```
 
 Alternatively, download the repository as a ZIP and extract it into `ComfyUI/custom_nodes`. Make sure the extension folder contains `__init__.py`.
 
 Restart ComfyUI and refresh your browser.
 
-## Usage
+## Usage or just use my workflow
 
 1. Double-click the ComfyUI canvas and search for **YuE2 Style Picker**.
 2. Click **Browse style library** and select a preset.
